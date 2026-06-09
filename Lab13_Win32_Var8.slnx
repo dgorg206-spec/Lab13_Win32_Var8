@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lab13_Win32_Var8/Lab13_Win32_Var8.vcxproj" />
+</Solution>
